@@ -1,24 +1,7 @@
-body {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    margin: 0;
-    background-color: #f9e3e3;
-    font-family: 'Arial', sans-serif;
-}
-
-.container {
-    text-align: center;
-}
-
 .header_text {
-    font-size: 3em;
-    color: #d32f2f;
+  font-size: 3em;
 }
 
 .gif_container img {
-    width: 45%; /* Adjust width so both fit on the screen */
-    max-width: 300px; /* Ensures they don’t get too large */
-    height: auto;
+  width: min(45%, 300px);
 }
